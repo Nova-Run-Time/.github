@@ -10,7 +10,7 @@ We design and engineer tailored software platforms for businesses looking to eli
 - **High-Precision Digital Experiences** — Interactive engineering combining WebGL/3D, motion choreography, and accessible performance.
 
 ### Official Channels
-- 🌐 **Website (EN):** [https://novaruntime.dev/en](https://novaruntime.dev/en)
-- 🇧🇷 **Website (PT-BR):** [https://novaruntime.dev](https://novaruntime.dev)
-- 📸 **Instagram:** [@novaruntime](https://www.instagram.com/novaruntime/)
-- ✉️ **Contact:** Novaruntimee@gmail.com
+- **Website (EN):** [https://novaruntime.dev/en](https://novaruntime.dev/en)
+- **Website (PT-BR):** [https://novaruntime.dev](https://novaruntime.dev)
+- **Instagram:** [@novaruntime](https://www.instagram.com/novaruntime/)
+- **Contact:** Novaruntimee@gmail.com
