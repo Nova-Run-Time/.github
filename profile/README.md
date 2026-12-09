@@ -1,4 +1,4 @@
-![Nova Runtime — Software Studio](https://novaruntime.dev/brand/og-banner-en.jpg)
+![Nova Runtime — Software Studio](./banner.webp)
 
 # Nova Runtime — Software Studio
 
