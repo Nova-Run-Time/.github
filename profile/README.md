@@ -1,3 +1,5 @@
+![Nova Runtime — Software Studio](https://novaruntime.dev/brand/og-banner-en.jpg)
+
 # Nova Runtime — Software Studio
 
 **Nova Runtime** (also known as **NovaRuntime**, **Nova Run Time**, or **NRT**) is a Software Studio specializing in custom product engineering, high-performance web systems, and deterministic AI agent automation.
